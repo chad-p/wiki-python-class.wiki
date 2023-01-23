@@ -44,7 +44,7 @@ What do you pick?  Rock
 
 ### Solution
 Please view the solution after you have attempted it on your own.
-- [Solution](labs/solutions/rock_paper_scissors.py)
+- [Solution](https://github.com/chad-p/wiki-python-class/wiki/Lesson-01/labs/solutions/rock_paper_scissors.py)
 
 
 # Planet Weights
@@ -70,7 +70,7 @@ Design a Python program that asks a user for their name and weight. The program 
 * Pluto - .06
 
 ### Example:
-![Example](/resources/images/Lab%20-%20Planet%20Weights.jpg)
+![Example](https://github.com/chad-p/wiki-python-class/wiki/Lesson-01/resources/images/Lab%20-%20Planet%20Weights.jpg)
 
 
 # Tip Calculator
@@ -83,5 +83,5 @@ Design a Python program that asks a user for their name and weight. The program 
      - Total Meal Cost
 
 ### Example
-![Example](/resources/images/Lab%20-%20Tip%20Calculator.jpg)
+![Example](https://github.com/chad-p/wiki-python-class/wiki/Lesson-01/resources/images/Lab%20-%20Tip%20Calculator.jpg)
 
