@@ -45,6 +45,14 @@ Welcome to the Python Class Wiki! This is a page that I use to share additional 
 * [Lesson 06](https://github.com/chad-p/wiki-python-class/wiki/Lesson-06)
 
 
+# Additional Labs
+* [Odd or Even](labs/odd_or_even.md)
+* [Guess the Number](labs/guess_the_number.md)
+* [Rock Paper Scissors](labs/rock_paper_scissors.md)
+* [Planet Weights](labs/planet_weights.md)
+* [Tip Calculator](labs/tip_calculator.md)
+
+
 # Additional Learning Topics
 * Git
     * https://www.freecodecamp.org/news/the-essentials-of-git-explained-in-five-minutes-d554019eded9/
