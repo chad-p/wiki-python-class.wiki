@@ -21,4 +21,4 @@ I choose Scissors.  You won!
 
 ### Solution
 Please view the solution after you have attempted it on your own.
-- [Solution](solutions/rock_paper_scissors.py)
+- [Solution](labs/solutions/rock_paper_scissors.py)
