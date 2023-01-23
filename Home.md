@@ -17,7 +17,16 @@ Welcome to the Python Class Wiki! This is a page that I use to share additional 
 
 
 # Additional Labs
-* [Labs](Labs.md)
+* [Labs](https://github.com/chad-p/wiki-python-class/wiki/Labs)
+
+
+# Lesson Pages
+* [Lesson 01](https://github.com/chad-p/wiki-python-class/wiki/Lesson-01)
+* [Lesson 02](https://github.com/chad-p/wiki-python-class/wiki/Lesson-02)
+* [Lesson 03](https://github.com/chad-p/wiki-python-class/wiki/Lesson-03)
+* [Lesson 04](https://github.com/chad-p/wiki-python-class/wiki/Lesson-04)
+* [Lesson 05](https://github.com/chad-p/wiki-python-class/wiki/Lesson-05)
+* [Lesson 06](https://github.com/chad-p/wiki-python-class/wiki/Lesson-06)
 
 
 # Kahoots
@@ -38,15 +47,6 @@ Welcome to the Python Class Wiki! This is a page that I use to share additional 
 * [Lesson 05](https://webcrate.linuxinstructor.deta.app/crate/public/INhF3ezZabGAmNuw)
 * [Lesson 06](https://webcrate.linuxinstructor.deta.app/crate/public/drk44Fysc4NhRF3d)
 * [Lesson 07](https://webcrate.linuxinstructor.deta.app/crate/public/FuGY9QkJvUmuREBk)
-
-
-# Lesson Pages
-* [Lesson 01](https://github.com/chad-p/wiki-python-class/wiki/Lesson-01)
-* [Lesson 02](https://github.com/chad-p/wiki-python-class/wiki/Lesson-02)
-* [Lesson 03](https://github.com/chad-p/wiki-python-class/wiki/Lesson-03)
-* [Lesson 04](https://github.com/chad-p/wiki-python-class/wiki/Lesson-04)
-* [Lesson 05](https://github.com/chad-p/wiki-python-class/wiki/Lesson-05)
-* [Lesson 06](https://github.com/chad-p/wiki-python-class/wiki/Lesson-06)
 
 
 # Additional Learning Topics
