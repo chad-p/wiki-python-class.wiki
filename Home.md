@@ -16,6 +16,10 @@ Welcome to the Python Class Wiki! This is a page that I use to share additional 
 * https://www.online-python.com/online_python_compiler
 
 
+# Additional Labs
+* [Labs](Labs.md)
+
+
 # Kahoots
 * [Lesson 01](https://kahoot.it/challenge/?quiz-id=f3ba943c-f407-44d5-b3e4-9a4fa1fdb2cd&single-player=true)
 * [Lesson 02](https://kahoot.it/challenge/?quiz-id=5899d8a4-ed2a-45c7-8f9e-6d6c535cab89&single-player=true)
@@ -43,14 +47,6 @@ Welcome to the Python Class Wiki! This is a page that I use to share additional 
 * [Lesson 04](https://github.com/chad-p/wiki-python-class/wiki/Lesson-04)
 * [Lesson 05](https://github.com/chad-p/wiki-python-class/wiki/Lesson-05)
 * [Lesson 06](https://github.com/chad-p/wiki-python-class/wiki/Lesson-06)
-
-
-# Additional Labs
-* [Odd or Even](labs/odd_or_even.md)
-* [Guess the Number](labs/guess_the_number.md)
-* [Rock Paper Scissors](labs/rock_paper_scissors.md)
-* [Planet Weights](labs/planet_weights.md)
-* [Tip Calculator](labs/tip_calculator.md)
 
 
 # Additional Learning Topics
