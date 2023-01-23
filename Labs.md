@@ -14,10 +14,10 @@ Give me a number? 5
 
 
 # Guess the Number
-## Goal
+### Goal
 Write a program that picks a random number from 1-10.  Then ask a user to guess the number.  Output if the guess was correct or not.
  
-## Example
+### Example
 ```
 I'm thinking of a number between 1-10, what is it?  5
 > Sorry, the number was 7.
@@ -48,14 +48,14 @@ Please view the solution after you have attempted it on your own.
 
 
 # Planet Weights
-## Goal
+### Goal
 You can calculate an individual's weight on another planet by multiplying their weight times the relative surface gravity of the other world.
 
 > Weight on Other Planet **=** Weight on Earth **x** Multiple of Earth’s Gravity
 
 Design a Python program that asks a user for their name and weight. The program will greet the user by name and then calculate/display the user's weight on the other planets. Each item should be displayed on a line by itself.
 
-## Use the following values for the conversions
+### Use the following values for the conversions
 * Body - Multiple of Earth's Gravity 
 * Sun - 27.01
 * Mercury - .38
@@ -69,12 +69,12 @@ Design a Python program that asks a user for their name and weight. The program 
 * Neptune - 1.19
 * Pluto - .06
 
-## Example:
+### Example:
 ![Example](/resources/images/Lab%20-%20Planet%20Weights.jpg)
 
 
 # Tip Calculator
-## Goal
+### Goal
 - Given a tax rate of %8.75, prompt user for cost of a meal and how much to tip as a percentage.
 - Output to user this information.
      - Cost of meal
@@ -82,6 +82,6 @@ Design a Python program that asks a user for their name and weight. The program 
      - Cost of tip
      - Total Meal Cost
 
-## Example
+### Example
 ![Example](/resources/images/Lab%20-%20Tip%20Calculator.jpg)
 
