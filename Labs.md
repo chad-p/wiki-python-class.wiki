@@ -6,11 +6,14 @@ Write a program that asks for a number and outputs if the number is odd or even.
 
 ### Example
 ```
-Give me a number? 5
-> That number is: ODD
+Give me a number: 5
+> Your number 5 is an odd number.
 ```
+* Hint: What does Modulus do again?
 
-* Hint: There a library that can pick a random number.
+### Solution
+Please view the solution after you have attempted it on your own.
+- [Solution](https://github.com/chad-p/wiki-python-class/wiki/labs/solutions/odd_or_even.py)
 
 
 # Guess the Number
@@ -22,6 +25,10 @@ Write a program that picks a random number from 1-10.  Then ask a user to guess 
 I'm thinking of a number between 1-10, what is it?  5
 > Sorry, the number was 7.
 ```
+
+* Hint: There a library that can pick a random number.
+- [Solution](https://github.com/chad-p/wiki-python-class/wiki/labs/solutions/guess_that_number.py)
+
 
 # Rock Paper Scissors
 ### Goal
@@ -72,6 +79,10 @@ Design a Python program that asks a user for their name and weight. The program 
 ### Example:
 ![Example](https://github.com/chad-p/wiki-python-class/wiki/resources/images/Lab%20-%20Planet%20Weights.jpg)
 
+### Solution
+Please view the solution after you have attempted it on your own.
+- [Solution](https://github.com/chad-p/wiki-python-class/wiki/labs/solutions/planet_weights.py)
+
 
 # Tip Calculator
 ### Goal
@@ -85,3 +96,6 @@ Design a Python program that asks a user for their name and weight. The program 
 ### Example
 ![Example](https://github.com/chad-p/wiki-python-class/wiki/resources/images/Lab%20-%20Tip%20Calculator.jpg)
 
+### Solution
+Please view the solution after you have attempted it on your own.
+- [Solution](https://github.com/chad-p/wiki-python-class/wiki/labs/solutions/tip_calculator.py)
