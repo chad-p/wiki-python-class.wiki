@@ -65,7 +65,7 @@ You can calculate an individual's weight on another planet by multiplying their 
 
 Design a Python program that asks a user for their name and weight. The program will greet the user by name and then calculate/display the user's weight on the other planets. Each item should be displayed on a line by itself.
 
-### Use the following values for the conversions
+#### Use the following values for the conversions
 * Body - Multiple of Earth's Gravity 
 * Sun - 27.01
 * Mercury - .38
