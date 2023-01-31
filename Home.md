@@ -11,6 +11,8 @@ Welcome to the Python Class Wiki! This is a page that I use to share additional 
 * Quizlet Flashcards - https://quizlet.com/591555176/python-flash-cards/
 * Automate the Boring Stuff Book - https://automatetheboringstuff.com/
 * Python Terms - https://www.pythonforbeginners.com/python-glossary
+* Exercism Labs - https://exercism.org/tracks/python
+* Python Cheetsheet - https://www.pythoncheatsheet.org/
 
 # Sharing Code
 * https://www.online-python.com/online_python_compiler
