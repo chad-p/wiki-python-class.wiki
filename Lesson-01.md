@@ -30,7 +30,7 @@
 
 ## High Level vs Low Level
 * Low
-    * Assembly language - https://assembly.happycodings.com/code13.html
+    * Assembly language - https://codedocs.org/what-is/assembly-language
 * High
     * Java, C, Python, Ruby
 * [[/resources/images/high_level-low_level.png]]
