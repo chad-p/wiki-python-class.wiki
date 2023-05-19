@@ -12,7 +12,8 @@ Welcome to the Python Class Wiki! This is a page that I use to share additional 
 * Automate the Boring Stuff Book - https://automatetheboringstuff.com/
 * Python Terms - https://www.pythonforbeginners.com/python-glossary
 * Exercism Labs - https://exercism.org/tracks/python
-* Python Cheetsheet - https://www.pythoncheatsheet.org/
+* Python Cheetsheet Site - https://www.pythoncheatsheet.org/
+* [Python Cheetsheet JPG](/chad-p/wiki-python-class/wiki/resources/images/Python-Cheat-Sheet.jpg) 
 
 # Sharing Code
 * https://www.online-python.com/online_python_compiler
