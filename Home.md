@@ -57,17 +57,52 @@ Welcome to the Python Class Wiki! This is a page that I use to share additional 
     * https://dangitgit.com/en
     * https://learngitbranching.js.org/
 * Interesting Python Libraries
-    * Netaddr - https://github.com/drkjam/netaddr
-    * Netmiko - https://pypi.org/project/netmiko/
-    * Paramiko - https://github.com/paramiko/paramiko
-    * Scapy - https://github.com/secdev/scapy
-    * Napalm - https://github.com/napalm-automation/napalm
-    * Pyez - https://github.com/Juniper/py-junos-eznc
-    * NX-API - https://developer.cisco.com/docs/nx-os#!working-with-nx-api-cli
-    * Nornir - https://github.com/nornir-automation/nornir
-    * Configparser - https://github.com/python/cpython/blob/master/Lib/configparser.py
-    * Pasdas - https://github.com/pandas-dev/pandas
-    * boto3 (AWS) - https://github.com/boto/boto3
-    * google-api-python-client - https://github.com/google/google-api-python-client
-    * PyMYSQL - https://github.com/PyMySQL/PyMySQL
-    * Psycopg - http://initd.org/psycopg/
+    * Data Analysis
+        * Pandas - https://github.com/pandas-dev/pandas
+        * NumPy
+        * Matplotlib
+        * Scikit-learn
+        * SciPy
+    * GUI
+        * Tkinter
+        * PyQt
+        * wxPython
+        * Kivy
+        * PySide
+    * Web Scrapping
+        * Scapy - https://github.com/secdev/scapy
+        * Requests
+        * BeautifulSoup
+        * Selenium
+        * Lxml 
+    * Web Framework
+        * FastAPI
+        * Flask
+        * Django
+        * Pyramid
+        * Dash
+    * Game Development
+        * Pygame
+        * PyOpenGL
+        * Panda3D
+        * Pyglet
+        * Arcade
+    * Unit Testing
+        * unittest
+        * pytest
+        * nose
+        * doctest
+        * tox
+    * System Administration
+        * Netaddr - https://github.com/drkjam/netaddr
+        * Netmiko - https://pypi.org/project/netmiko/
+        * Paramiko - https://github.com/paramiko/paramiko
+        * Napalm - https://github.com/napalm-automation/napalm
+        * Pyez - https://github.com/Juniper/py-junos-eznc
+        * NX-API - https://developer.cisco.com/docs/nx-os#!working-with-nx-api-cli
+        * Nornir - https://github.com/nornir-automation/nornir
+        * Configparser - https://github.com/python/cpython/blob/master/Lib/configparser.py
+        * boto3 (AWS) - https://github.com/boto/boto3
+        * google-api-python-client - https://github.com/google/google-api-python-client
+        * PyMYSQL - https://github.com/PyMySQL/PyMySQL
+        * Psycopg - http://initd.org/psycopg/
