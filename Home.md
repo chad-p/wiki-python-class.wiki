@@ -107,3 +107,7 @@ Welcome to the Python Class Wiki! This is a page that I use to share additional 
         * google-api-python-client - https://github.com/google/google-api-python-client
         * PyMYSQL - https://github.com/PyMySQL/PyMySQL
         * Psycopg - http://initd.org/psycopg/
+    * Machine Learning
+        * Keras
+        * TensorFlow
+        * OpenCV
