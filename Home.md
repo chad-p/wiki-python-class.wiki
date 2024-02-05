@@ -42,16 +42,6 @@ Welcome to the Python Class Wiki! This is a page that I use to share additional 
 * [Final Exam Review](https://kahoot.it/challenge/?quiz-id=965d1314-f019-4300-9553-7695c52ef571&single-player=true)
 
 
-# Webcrates
-* [Lesson 01](https://webcrate.linuxinstructor.deta.app/crate/public/58ba25Tn4NPIpgGI)
-* [Lesson 02](https://webcrate.linuxinstructor.deta.app/crate/public/or1lOv6isVqTMfmP)
-* [Lesson 03](https://webcrate.linuxinstructor.deta.app/crate/public/axpluIF4zXxxuVbt)
-* [Lesson 04](https://webcrate.linuxinstructor.deta.app/crate/public/c7Ohq3Z6KdGAUg6Z)
-* [Lesson 05](https://webcrate.linuxinstructor.deta.app/crate/public/INhF3ezZabGAmNuw)
-* [Lesson 06](https://webcrate.linuxinstructor.deta.app/crate/public/drk44Fysc4NhRF3d)
-* [Lesson 07](https://webcrate.linuxinstructor.deta.app/crate/public/FuGY9QkJvUmuREBk)
-
-
 # Additional Learning Topics
 * Git
     * https://www.freecodecamp.org/news/the-essentials-of-git-explained-in-five-minutes-d554019eded9/
